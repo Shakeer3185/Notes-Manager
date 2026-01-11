@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import axios from "axios";
 import "./App.css";
 
-const API = "http://localhost:5000/api/notes";
+const API = "https://notes-manager-backend-uxxa.onrender.com/api/notes";
 
 function formatDate(dateStr) {
   return new Date(dateStr).toLocaleString();
